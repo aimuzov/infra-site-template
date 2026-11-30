@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/aimuzov/infra-site-template/compare/v1.3.2...v1.3.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update astro and svelte ([#52](https://github.com/aimuzov/infra-site-template/issues/52)) ([92c2f64](https://github.com/aimuzov/infra-site-template/commit/92c2f647c05a6effc28e2b9f157d268641d395a8))
+
 ## [1.3.2](https://github.com/aimuzov/infra-site-template/compare/v1.3.1...v1.3.2) (2026-10-28)
 
 
